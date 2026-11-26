@@ -47,7 +47,7 @@ class BatchPredictor:
         output_csv.parent.mkdir(parents=True, exist_ok=True)
         predictions_df.to_csv(output_csv, index=False)
         logger.info(
-            "%d predictions were saved in the column: '%s'.",
+            "Saved %d predictions to %s (column: '%s').",
             len(predictions_df),
             output_csv,
             PREDICTION_COLUMN,
