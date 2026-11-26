@@ -1,0 +1,86 @@
+{
+  "selected_model": "gradient_boosting",
+  "best_params": {
+    "regressor__learning_rate": 0.05,
+    "regressor__max_depth": 3,
+    "regressor__n_estimators": 500,
+    "regressor__subsample": 0.8
+  },
+  "cv_rmse_mean": 1.96101617680914,
+  "cv_rmse_std": 0.1628286183965075,
+  "cv_mae_mean": 1.5826383865294256,
+  "cv_r2_mean": 0.8473664491070408,
+  "train_rmse": 0.6467081188537761,
+  "train_mae": 0.5234634026948303,
+  "train_r2": 0.983833758685785,
+  "n_samples": 800,
+  "n_features": 20,
+  "feature_columns": [
+    "feature_0",
+    "feature_1",
+    "feature_2",
+    "feature_3",
+    "feature_4",
+    "feature_5",
+    "feature_6",
+    "feature_7",
+    "feature_8",
+    "feature_9",
+    "feature_10",
+    "feature_11",
+    "feature_12",
+    "feature_13",
+    "feature_14",
+    "feature_15",
+    "feature_16",
+    "feature_17",
+    "feature_18",
+    "feature_19"
+  ],
+  "target_column": "target",
+  "trained_at_utc": "2026-11-26T16:35:24.371724+00:00",
+  "candidates_benchmark": [
+    {
+      "name": "gradient_boosting",
+      "cv_rmse_mean": 1.9971010780395613,
+      "cv_rmse_std": 0.1552294988492116,
+      "cv_mae_mean": 1.6153214928083088,
+      "cv_r2_mean": 0.8419740758557264
+    },
+    {
+      "name": "hist_gradient_boosting",
+      "cv_rmse_mean": 2.0321603011407525,
+      "cv_rmse_std": 0.19782128845669855,
+      "cv_mae_mean": 1.6318607957922011,
+      "cv_r2_mean": 0.8360360328499645
+    },
+    {
+      "name": "extra_trees",
+      "cv_rmse_mean": 2.3508075405172795,
+      "cv_rmse_std": 0.1612733771109135,
+      "cv_mae_mean": 1.8828601907240397,
+      "cv_r2_mean": 0.7824928792065242
+    },
+    {
+      "name": "random_forest",
+      "cv_rmse_mean": 2.518376160139229,
+      "cv_rmse_std": 0.2424022123032442,
+      "cv_mae_mean": 2.007890355017758,
+      "cv_r2_mean": 0.7503016276613779
+    },
+    {
+      "name": "ridge",
+      "cv_rmse_mean": 2.829103627498946,
+      "cv_rmse_std": 0.2879712726026287,
+      "cv_mae_mean": 2.203895433024427,
+      "cv_r2_mean": 0.6825587435993821
+    },
+    {
+      "name": "mlp_regressor",
+      "cv_rmse_mean": 3.013344547294726,
+      "cv_rmse_std": 0.2615177438535861,
+      "cv_mae_mean": 2.3993894894556265,
+      "cv_r2_mean": 0.6415187451978234
+    }
+  ]
+}
